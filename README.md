@@ -1,4 +1,4 @@
-# EverBee Research
+# EverBee
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,135 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-EverBee Research is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://everbee.com/
+EverBee provides a SaaS platform that helps Etsy sellers discover winning products by offering real‑time sales data, keyword research, trend tracking, and shop analysis. The service includes a free Chrome extension and a web dashboard that aggregates product performance metrics, enabling merchants to optimize listings, identify high‑demand items, and grow revenue. EverBee serves over a million sellers worldwide, delivering insights into pricing, competition, and market trends to drive e‑commerce success.
+
+**Areas:** SaaS · E-commerce · Analytics · Etsy · Product Research
+
+## EverBee on APIs.io
+
+Everything profiled for EverBee is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/everbee-com/](https://apis.io/providers/everbee-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [EverBee Keywords API](https://apis.io/apis/everbee-com/everbee-com-keywords-api/) — APIs for keyword research, trends, and analytics.
+- [EverBee Listings API](https://apis.io/apis/everbee-com/everbee-com-listings-api/) — APIs to get listing data, update listings, and metrics.
+- [EverBee Product Ideas API](https://apis.io/apis/everbee-com/everbee-com-product-ideas-api/) — Validate a product idea and discover niches, with a verdict and a 0-100 opportunity score.
+- [EverBee Shops API](https://apis.io/apis/everbee-com/everbee-com-shops-api/) — APIs to get shops data, details, and listings.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [EverBee Agentic Access](https://apis.io/agentic-access/everbee-com/everbee-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Everbee Com Context](https://apis.io/jsonld/everbee-com/everbee-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [EverBee API Rules](https://apis.io/rules/everbee-com/everbee-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [EverBee Authentication](https://apis.io/security/everbee-com/everbee-com-authentication/)
+- [EverBee Domain Security](https://apis.io/security/everbee-com/everbee-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [EverBee Plans Pricing](https://apis.io/plans/everbee-com/everbee-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://everbee.com/)
+- [Documentation](https://dev.everbee.io/)
+- [API reference](https://research-open-api.everbee.com/docs/swagger.html)
+- [Pricing](https://www.everbee.io/pricing)
+- [Sign up](https://auth.everbee.io/signup?redirect_to=https%3A%2F%2Fapp.everbee.io)
+- [Support](https://help.everbee.io)
+- [Changelog](https://www.everbee.io/changelog)
+- [Blog](https://blog.everbee.io)
+- [Terms of service](https://www.everbee.io/legal/terms-of-service)
+- [Privacy policy](https://www.everbee.io/legal/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 53.5** — developing · rubric 0.44.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 62.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 41.9 |
+| Access clarity | 59.1 |
+
+**Agent readiness 43.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 19.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/everbee-com/](https://apis.io/providers/everbee-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for EverBee: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/everbee-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
